@@ -323,3 +323,19 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+
+.section.red {
+    color: red;
+}
+
+.section.orange {
+    color: orange;
+}
+
+.section.blue {
+    color: blue;
+}
+
+.section.green {
+    color: green;
+}
